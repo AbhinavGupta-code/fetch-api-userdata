@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Data Fetcher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>User Profiles</h1>
+            <button id="reload-button">Reload Data</button>
+        </header>
+        <main>
+            <div id="loading-indicator" class="hidden">
+                <div class="spinner"></div>
+                <p>Loading user data...</p>
+            </div>
+            <div id="error-message" class="hidden"></div>
+            <div id="user-container">
+                </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
